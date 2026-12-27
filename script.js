@@ -37,7 +37,7 @@ resume.addEventListener('click', event => {
 document.querySelector('#print-resume').addEventListener('click', () => window.print());
 document.querySelector('#copy-email').addEventListener('click', async () => {
   const status = document.querySelector('#copy-status');
-  const email = 'vviniciusgois@gmail.com';
+  const email = 'vviniciusggois@gmail.com';
   try {
     if (!navigator.clipboard || !window.isSecureContext) throw new Error('Clipboard unavailable');
     await navigator.clipboard.writeText(email);
